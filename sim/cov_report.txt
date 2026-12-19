@@ -1,0 +1,327 @@
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 20:01:28 on Dec 17,2026
+vcover report -details -cvg IP_MERGE.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /timer_pkg
+=== Design Unit: work.timer_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      6        na        na   100.00%
+        Coverpoints/Crosses         14        na        na        na
+            Covergroup Bins         66        66         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /timer_pkg/scoreboard/apb_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                    17         17          -                      
+    missing/total bins:                                     0         17          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_apb_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin tcr                                          1395          1          -    Covered              
+        bin tsr                                          3205          1          -    Covered              
+        bin tdr                                           374          1          -    Covered              
+        bin tie                                           362          1          -    Covered              
+        bin rsvd                                          164          1          -    Covered              
+    Coverpoint cp_apb_rw                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rd                                           3103          1          -    Covered              
+        bin wr                                           2397          1          -    Covered              
+    Cross cx_addr_rw                                  100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <rsvd,wr>                                  82          1          -    Covered              
+            bin <rsvd,rd>                                  82          1          -    Covered              
+            bin <tdr,rd>                                   24          1          -    Covered              
+            bin <tcr,rd>                                   33          1          -    Covered              
+            bin <tie,wr>                                  281          1          -    Covered              
+            bin <tdr,wr>                                  350          1          -    Covered              
+            bin <tsr,wr>                                  322          1          -    Covered              
+            bin <tcr,wr>                                 1362          1          -    Covered              
+            bin <tie,rd>                                   81          1          -    Covered              
+            bin <tsr,rd>                                 2883          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tcr_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                    10         10          -                      
+    missing/total bins:                                     0         10          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_clk_div                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin div1                                          613          1          -    Covered              
+        bin div2                                          266          1          -    Covered              
+        bin div4                                          254          1          -    Covered              
+        bin div8                                          229          1          -    Covered              
+    Coverpoint cp_count_dir                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cnt_up                                        876          1          -    Covered              
+        bin cnt_down                                      486          1          -    Covered              
+    Coverpoint cp_load                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin normal                                       1022          1          -    Covered              
+        bin load                                          340          1          -    Covered              
+    Coverpoint cp_timer_en                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin dis                                          1084          1          -    Covered              
+        bin en                                            278          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tdr_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                     7          7          -                      
+    missing/total bins:                                     0          7          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_tdr_val                             100.00%        100          -    Covered              
+        covered/total bins:                                 7          7          -                      
+        missing/total bins:                                 0          7          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                          185          1          -    Covered              
+        bin min_val                                         6          1          -    Covered              
+        bin low                                            49          1          -    Covered              
+        bin mid                                            46          1          -    Covered              
+        bin high                                           50          1          -    Covered              
+        bin near_max                                        6          1          -    Covered              
+        bin max_val                                         8          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tie_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_tie_mask                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin none                                           99          1          -    Covered              
+        bin ovf_only                                       63          1          -    Covered              
+        bin udf_only                                       59          1          -    Covered              
+        bin both                                           60          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tsr_w1c_cg                100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_tsr_w1c                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_clr                                         37          1          -    Covered              
+        bin clr_ovf                                        93          1          -    Covered              
+        bin clr_udf                                        82          1          -    Covered              
+        bin clr_both                                      110          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/comb_run_cg               100.00%        100          -    Covered              
+    covered/total bins:                                    24         24          -                      
+    missing/total bins:                                     0         24          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_run_div                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin div1                                           72          1          -    Covered              
+        bin div2                                           71          1          -    Covered              
+        bin div4                                           72          1          -    Covered              
+        bin div8                                           63          1          -    Covered              
+    Coverpoint cp_run_dir                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cnt_up                                        149          1          -    Covered              
+        bin cnt_down                                      129          1          -    Covered              
+    Coverpoint cp_run_load_mode                       100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_load                                       130          1          -    Covered              
+        bin load_tdr                                      148          1          -    Covered              
+    Cross cx_div_dir_ld                               100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <div8,cnt_up,no_load>                      21          1          -    Covered              
+            bin <div8,cnt_up,load_tdr>                     16          1          -    Covered              
+            bin <div8,cnt_down,no_load>                     9          1          -    Covered              
+            bin <div8,cnt_down,load_tdr>                   17          1          -    Covered              
+            bin <div4,cnt_up,no_load>                      24          1          -    Covered              
+            bin <div4,cnt_up,load_tdr>                     19          1          -    Covered              
+            bin <div4,cnt_down,no_load>                     8          1          -    Covered              
+            bin <div4,cnt_down,load_tdr>                   21          1          -    Covered              
+            bin <div2,cnt_up,no_load>                      21          1          -    Covered              
+            bin <div2,cnt_up,load_tdr>                     18          1          -    Covered              
+            bin <div2,cnt_down,no_load>                    14          1          -    Covered              
+            bin <div2,cnt_down,load_tdr>                   18          1          -    Covered              
+            bin <div1,cnt_up,no_load>                      15          1          -    Covered              
+            bin <div1,cnt_up,load_tdr>                     15          1          -    Covered              
+            bin <div1,cnt_down,no_load>                    18          1          -    Covered              
+            bin <div1,cnt_down,load_tdr>                   24          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /timer_pkg/scoreboard/apb_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                    17         17          -                      
+    missing/total bins:                                     0         17          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_apb_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin tcr                                          1395          1          -    Covered              
+        bin tsr                                          3205          1          -    Covered              
+        bin tdr                                           374          1          -    Covered              
+        bin tie                                           362          1          -    Covered              
+        bin rsvd                                          164          1          -    Covered              
+    Coverpoint cp_apb_rw                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rd                                           3103          1          -    Covered              
+        bin wr                                           2397          1          -    Covered              
+    Cross cx_addr_rw                                  100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <rsvd,wr>                                  82          1          -    Covered              
+            bin <rsvd,rd>                                  82          1          -    Covered              
+            bin <tdr,rd>                                   24          1          -    Covered              
+            bin <tcr,rd>                                   33          1          -    Covered              
+            bin <tie,wr>                                  281          1          -    Covered              
+            bin <tdr,wr>                                  350          1          -    Covered              
+            bin <tsr,wr>                                  322          1          -    Covered              
+            bin <tcr,wr>                                 1362          1          -    Covered              
+            bin <tie,rd>                                   81          1          -    Covered              
+            bin <tsr,rd>                                 2883          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tcr_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                    10         10          -                      
+    missing/total bins:                                     0         10          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_clk_div                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin div1                                          613          1          -    Covered              
+        bin div2                                          266          1          -    Covered              
+        bin div4                                          254          1          -    Covered              
+        bin div8                                          229          1          -    Covered              
+    Coverpoint cp_count_dir                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cnt_up                                        876          1          -    Covered              
+        bin cnt_down                                      486          1          -    Covered              
+    Coverpoint cp_load                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin normal                                       1022          1          -    Covered              
+        bin load                                          340          1          -    Covered              
+    Coverpoint cp_timer_en                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin dis                                          1084          1          -    Covered              
+        bin en                                            278          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tdr_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                     7          7          -                      
+    missing/total bins:                                     0          7          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_tdr_val                             100.00%        100          -    Covered              
+        covered/total bins:                                 7          7          -                      
+        missing/total bins:                                 0          7          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                          185          1          -    Covered              
+        bin min_val                                         6          1          -    Covered              
+        bin low                                            49          1          -    Covered              
+        bin mid                                            46          1          -    Covered              
+        bin high                                           50          1          -    Covered              
+        bin near_max                                        6          1          -    Covered              
+        bin max_val                                         8          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tie_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_tie_mask                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin none                                           99          1          -    Covered              
+        bin ovf_only                                       63          1          -    Covered              
+        bin udf_only                                       59          1          -    Covered              
+        bin both                                           60          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/tsr_w1c_cg                100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_tsr_w1c                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_clr                                         37          1          -    Covered              
+        bin clr_ovf                                        93          1          -    Covered              
+        bin clr_udf                                        82          1          -    Covered              
+        bin clr_both                                      110          1          -    Covered              
+ TYPE /timer_pkg/scoreboard/comb_run_cg               100.00%        100          -    Covered              
+    covered/total bins:                                    24         24          -                      
+    missing/total bins:                                     0         24          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_run_div                             100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin div1                                           72          1          -    Covered              
+        bin div2                                           71          1          -    Covered              
+        bin div4                                           72          1          -    Covered              
+        bin div8                                           63          1          -    Covered              
+    Coverpoint cp_run_dir                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cnt_up                                        149          1          -    Covered              
+        bin cnt_down                                      129          1          -    Covered              
+    Coverpoint cp_run_load_mode                       100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_load                                       130          1          -    Covered              
+        bin load_tdr                                      148          1          -    Covered              
+    Cross cx_div_dir_ld                               100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <div8,cnt_up,no_load>                      21          1          -    Covered              
+            bin <div8,cnt_up,load_tdr>                     16          1          -    Covered              
+            bin <div8,cnt_down,no_load>                     9          1          -    Covered              
+            bin <div8,cnt_down,load_tdr>                   17          1          -    Covered              
+            bin <div4,cnt_up,no_load>                      24          1          -    Covered              
+            bin <div4,cnt_up,load_tdr>                     19          1          -    Covered              
+            bin <div4,cnt_down,no_load>                     8          1          -    Covered              
+            bin <div4,cnt_down,load_tdr>                   21          1          -    Covered              
+            bin <div2,cnt_up,no_load>                      21          1          -    Covered              
+            bin <div2,cnt_up,load_tdr>                     18          1          -    Covered              
+            bin <div2,cnt_down,no_load>                    14          1          -    Covered              
+            bin <div2,cnt_down,load_tdr>                   18          1          -    Covered              
+            bin <div1,cnt_up,no_load>                      15          1          -    Covered              
+            bin <div1,cnt_up,load_tdr>                     15          1          -    Covered              
+            bin <div1,cnt_down,no_load>                    18          1          -    Covered              
+            bin <div1,cnt_down,load_tdr>                   24          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 6
+
+Total Coverage By Instance (filtered view): 100.00%
+
+End time: 20:01:28 on Dec 17,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
